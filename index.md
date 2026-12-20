@@ -1,6 +1,6 @@
 # GIS final project
 
-GitHub no longer allows iframe elements, so I cannot display my interactive map directly here. Click [here](map1.html) to view my interactive map
+# GitHub no longer allows iframe elements, so I cannot display my interactive map directly here. Click [here](map1.html) to view my interactive map
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
