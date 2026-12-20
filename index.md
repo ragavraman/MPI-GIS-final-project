@@ -1,6 +1,3 @@
-# Map of New Jersey vehicle inspection locations
-This is my map for Assignment 8 for the Command Line GIS class.
+# GIS final project
 
-<iframe src="nj_vehicle_inspection_map.html" width="500", height="500"></iframe>
-
-You can also explore this map [here](nj_vehicle_inspection_map.html).
+Click [here](map1.html) to view my maps
